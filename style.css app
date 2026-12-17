@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+body{
+	background-color: aqua;
+}
+
+h1{
+	color: hotpink;
+	text-decoration-line: underline
+}
+.navbar{
+	position: static;
+	top: 0;
+	left: 0;
+	width: 100%;
+	background-color: darkorchid;
+	display: grid;
+	justify-content: space-between;
+	padding: 20px 0;
+	z-index: 1200;
+	box-shadow: 0 3px 5px rgba(6, 4, 0, 0.2);
+}
+
+.navbar a {
+	color: darkturquoise;
+	text-decoration: none;
+	font-size: 45px;
+	font-weight: bold;
+	margin: 0 40px;
+	padding: 8px 16px;
+	border-radius: 4px;
+	transition: background-color 0.3s, color 0.3s;
+}
